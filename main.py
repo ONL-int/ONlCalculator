@@ -24,10 +24,22 @@ color_black_aura = "#11100F"
 window = tkinter.Tk() #create the window
 window.title("calculator")
 window.resizable(False, False)
+window.config(background=color_black_aura)
 
-frame = tkinter.Frame(window)
-label = tkinter.Label(frame, text="0", font=("Arial", 45), background=color_gray,
-                      foreground=color_white)
+frame = tkinter.Frame(window, background=color_titanium)
+frame.pack()   #  CRITICAL: Pack the frame into te window so it expands
+
+label = tkinter.Label(
+    frame,
+    text="0",
+    font=("Arial", 45),
+    background=color_winter_gray,
+    foreground=color_white,
+    anchor="e",
+    width=11,
+    padx=15,
+    pady=10
+)
 
 label.grid(row=0, column=0)
 
