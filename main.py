@@ -24,23 +24,23 @@ color_black_aura = "#11100F"
 window = tkinter.Tk() #create the window
 window.title("calculator")
 window.resizable(False, False)
-window.config(background=color_black_aura)
 
-frame = tkinter.Frame(window, background=color_titanium)
-frame.pack()   #  CRITICAL: Pack the frame into te window so it expands
+frame = tkinter.Frame(window)
+label = tkinter.Label(frame, text="0", font=("Arial", 45), background=color_winter_gray,
+                      foreground=color_white, anchor="e")
 
-label = tkinter.Label(
-    frame,
-    text="0",
-    font=("Arial", 45),
-    background=color_winter_gray,
-    foreground=color_white,
-    anchor="e",
-    width=11,
-    padx=15,
-    pady=10
-)
+label.grid(row=0, column=0, columnspan=column_count, sticky="we")
 
-label.grid(row=0, column=0)
+for row in range(row_count):
+    for column in range(column_count):
+        value = button_values[row][column]
+        button = tkinter.Button( frame, text=value, font=("Arial", 30), width=column_count - 1, height=1,
+                                 command=lambda value=value: button_clicked(value))
+        button.grid(row=row+1, column=column)
+
+frame.pack()
+
+def button_clicked(value):
+    pass
 
 window.mainloop()
