@@ -88,6 +88,7 @@ def button_clicked(value):
                 A = label["text"]
                 label["text"] = "0"
                 B = "0"
+            operator = value  #500 +, *
 
 
 
