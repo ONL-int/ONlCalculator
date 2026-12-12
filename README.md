@@ -7,6 +7,7 @@
 - Basic calculation addition, subtraction, multiplication, and division
 - Decimal input, sign toggle (`+/-`), percentage (`%`), and clear (`AC`)
 
+##Install
 ```bash
 git clone https://github.com/ONL-int/ONlCalculator.git
 cd ONlCalculator
